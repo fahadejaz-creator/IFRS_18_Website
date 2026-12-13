@@ -1,0 +1,335 @@
+/* =====================================================================
+   COLOURS — change the theme here, and only here.
+   Every page uses these names. Edit a value (for example the hex code
+   after --brand) and save; the whole site changes colour.
+   ===================================================================== */
+:root {
+  --brand: #14532d;            /* main colour: header, buttons, headings */
+  --brand-dark: #0b3a1e;       /* darker shade: links you point at */
+  --on-brand: #ffffff;         /* text placed on top of the main colour */
+  --page-background: #ffffff;  /* background of every page */
+  --card-background: #f1f7f3;  /* background of boxes and cards */
+  --text: #1a1a1a;             /* normal text */
+  --muted-text: #4a5a50;       /* smaller, quieter text (sources, notes) */
+  --border: #c9dccf;           /* thin lines around boxes */
+  --link: #166534;             /* links inside the text */
+  --done: #dcfce7;             /* background of a ticked checklist task */
+}
+
+/* ===================== Layout and text (no colours below this line other than the names above) ===================== */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--page-background);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Keeps text a readable width on big screens, with side space on phones */
+.container {
+  width: 100%;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+main {
+  flex: 1;
+  padding: 24px 0 40px;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--brand);
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: 1.8rem;
+  margin: 0 0 12px;
+}
+
+h2 {
+  font-size: 1.3rem;
+  margin: 28px 0 8px;
+}
+
+h3 {
+  font-size: 1.1rem;
+  margin: 0 0 6px;
+}
+
+a {
+  color: var(--link);
+}
+
+a:hover {
+  color: var(--brand-dark);
+}
+
+.lead {
+  font-size: 1.1rem;
+}
+
+.note {
+  color: var(--muted-text);
+  font-size: 0.95rem;
+}
+
+/* ===================== Header ===================== */
+
+.site-header {
+  background: var(--brand);
+  color: var(--on-brand);
+}
+
+.site-header .container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.site-title {
+  color: var(--on-brand);
+  font-weight: 700;
+  font-size: 1.15rem;
+  text-decoration: none;
+}
+
+.site-title:hover {
+  color: var(--on-brand);
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.site-nav a {
+  color: var(--on-brand);
+  text-decoration: none;
+  padding: 8px 12px; /* large enough to tap on a phone */
+  border-radius: 6px;
+  border: 1px solid transparent;
+}
+
+.site-nav a:hover {
+  color: var(--on-brand);
+  border-color: var(--on-brand);
+}
+
+.site-nav a.active {
+  background: var(--on-brand);
+  color: var(--brand);
+  font-weight: 600;
+}
+
+/* ===================== Footer ===================== */
+
+.site-footer {
+  background: var(--card-background);
+  border-top: 1px solid var(--border);
+  color: var(--muted-text);
+  font-size: 0.9rem;
+  padding: 16px 0;
+}
+
+.site-footer p {
+  margin: 4px 0;
+}
+
+/* ===================== Cards and lists ===================== */
+
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr; /* one column on phones */
+  gap: 14px;
+  margin: 16px 0;
+}
+
+@media (min-width: 640px) {
+  .card-grid {
+    grid-template-columns: 1fr 1fr; /* two columns on wider screens */
+  }
+}
+
+.card {
+  background: var(--card-background);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.card p {
+  margin: 0 0 8px;
+}
+
+.card-label {
+  color: var(--muted-text);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin: 0 0 4px;
+}
+
+.card-value {
+  color: var(--brand);
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0 0 6px;
+}
+
+.change-list {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0;
+  display: grid;
+  gap: 14px;
+}
+
+.change-title {
+  margin-top: 0;
+}
+
+.change-number {
+  display: inline-block;
+  background: var(--brand);
+  color: var(--on-brand);
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  text-align: center;
+  line-height: 28px;
+  font-weight: 700;
+  margin-right: 8px;
+}
+
+.source {
+  color: var(--muted-text);
+  font-size: 0.85rem;
+  margin: 6px 0 0;
+}
+
+.source a {
+  color: var(--muted-text);
+}
+
+/* ===================== Your dates page ===================== */
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 16px 0;
+  max-width: 320px;
+}
+
+.field label {
+  font-weight: 600;
+}
+
+select {
+  font-size: 1rem;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--page-background);
+  color: var(--text);
+}
+
+/* ===================== Checklist page ===================== */
+
+.progress {
+  background: var(--brand);
+  color: var(--on-brand);
+  border-radius: 10px;
+  padding: 12px 16px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin: 16px 0;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.task {
+  background: var(--card-background);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+
+.task.done {
+  background: var(--done);
+}
+
+.task label {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  cursor: pointer;
+}
+
+.task input[type="checkbox"] {
+  width: 22px;
+  height: 22px;
+  margin-top: 3px;
+  flex-shrink: 0;
+  accent-color: var(--brand);
+}
+
+.task.done .task-text {
+  text-decoration: line-through;
+}
+
+.task .source {
+  margin-left: 34px;
+}
+
+.button {
+  background: var(--page-background);
+  color: var(--brand);
+  border: 2px solid var(--brand);
+  border-radius: 6px;
+  padding: 10px 16px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 16px;
+}
+
+.button:hover {
+  background: var(--brand);
+  color: var(--on-brand);
+}
+
+/* ===================== Sources list ===================== */
+
+.source-list li {
+  margin-bottom: 6px;
+}
