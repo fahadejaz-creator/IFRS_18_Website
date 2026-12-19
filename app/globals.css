@@ -4,16 +4,16 @@
    after --brand) and save; the whole site changes colour.
    ===================================================================== */
 :root {
-  --brand: #14532d;            /* main colour: header, buttons, headings */
-  --brand-dark: #0b3a1e;       /* darker shade: links you point at */
+  --brand: #1e3a8a;            /* main colour: header, buttons, headings */
+  --brand-dark: #172554;       /* darker shade: links you point at */
   --on-brand: #ffffff;         /* text placed on top of the main colour */
   --page-background: #ffffff;  /* background of every page */
-  --card-background: #f1f7f3;  /* background of boxes and cards */
+  --card-background: #eff4fb;  /* background of boxes and cards */
   --text: #1a1a1a;             /* normal text */
-  --muted-text: #4a5a50;       /* smaller, quieter text (sources, notes) */
-  --border: #c9dccf;           /* thin lines around boxes */
-  --link: #166534;             /* links inside the text */
-  --done: #dcfce7;             /* background of a ticked checklist task */
+  --muted-text: #4a5568;       /* smaller, quieter text (sources, notes) */
+  --border: #c7d5ec;           /* thin lines around boxes */
+  --link: #1d4ed8;             /* links inside the text */
+  --done: #dbeafe;             /* background of a ticked checklist task */
 }
 
 /* ===================== Layout and text (no colours below this line other than the names above) ===================== */

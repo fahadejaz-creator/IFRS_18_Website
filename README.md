@@ -40,13 +40,13 @@ Every colour is set in **one place**: the top of `app/globals.css`.
 
 ```css
 :root {
-  --brand: #14532d;            /* main colour: header, buttons, headings */
+  --brand: #1e3a8a;            /* main colour: header, buttons, headings */
   --on-brand: #ffffff;         /* text placed on top of the main colour */
   ...
 }
 ```
 
-Change a value, for example `--brand: #1e3a8a;` for dark blue, and save the file. The whole site updates. Colours are written as hex codes; any online "colour picker" will give you one. Keep text readable: dark text on light backgrounds, and white text on a dark `--brand`.
+The site is dark blue and white. Change a value, for example `--brand: #14532d;` for dark green, and save the file. The whole site updates. Colours are written as hex codes; any online "colour picker" will give you one. Keep text readable: dark text on light backgrounds, and white text on a dark `--brand`.
 
 ## How to change the text
 
